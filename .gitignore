@@ -1,0 +1,13 @@
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.backup
+.terraform.lock.hcl
+
+# SSH Keys
+terra-key-ec2
+terra-key-ec2.pub
+*.pem
+
+# Terraform Variable Files
+*.tfvars
